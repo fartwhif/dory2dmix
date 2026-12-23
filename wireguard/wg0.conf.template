@@ -1,0 +1,13 @@
+[Interface]
+PrivateKey = __WG_PRIVATE_KEY__
+Address = __WG_ADDRESS__
+Table = 51820
+FwMark = 51820
+PostUp = ip rule add not fwmark 51820 table 51820
+PreDown = ip rule delete not fwmark 51820 table 51820
+
+[Peer]
+PublicKey = __WG_PEER_PUBLIC_KEY__
+AllowedIPs = __WG_PEER_ALLOWEDIPS__
+Endpoint = __WG_PEER_ENDPOINT__
+PersistentKeepalive = __WG_PEER_PERSISTENT_KEEPALIVE__

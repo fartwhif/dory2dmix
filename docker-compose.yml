@@ -1,0 +1,23 @@
+services:
+  dory2:
+    build: .
+    image: llama-cpp-cuda:dory2
+    container_name: dory2
+    restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    ports:
+      - "52343:52343"
+    volumes:
+      - .env:/app/.env:ro
+      - "/mnt/data/AI models:/hdd:ro"
+      - ./wireguard/wg0.conf.template:/etc/wireguard/wg0.conf.template:ro
+    cap_add:
+      - NET_ADMIN
+    sysctls:
+      - net.ipv4.conf.all.src_valid_mark=1
