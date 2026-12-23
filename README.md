@@ -19,6 +19,8 @@ Note: the **dmix** variant is a derivative of the Nemotron-Labs Dory 2.0
 weights — good, but not quite as good as the upstream weights themselves. See the
 video below for details.
 
+A $200 GPU can now bench press a proverbial 180 pounds.
+
 Measured on a 6 GB RTX 3050 with 2 loops: **~30 tokens/s decode**.
 
 ## Run
