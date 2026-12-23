@@ -38,7 +38,7 @@ llama-server -m Nemotron-Labs-Dory2.0-4B-2.7G-DMix-Q4_K_M.gguf -ngl 999 -c 32768
 ## Model
 
 `Nemotron-Labs-Dory2.0-4B-2.7G-DMix-Q4_K_M.gguf` — see the
-[model card](https://huggingface.co/nvidia/Nemotron-Labs-Dory2.0-4B) and the
+[model card](https://huggingface.co/Me-Daniel/Nemotron-Labs-Dory2.0-4B-2.7GB-GGUF) and the
 walkthrough video: https://www.youtube.com/watch?v=GrhK1VCOiGE
 
 ## Notes
