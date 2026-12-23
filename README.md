@@ -6,19 +6,17 @@ llama.cpp in a Docker container, with a WireGuard tunnel into the mesh.
 The llama.cpp build is the **Dory 2.0 support PR** —
 [ggml-org/llama.cpp#32766](https://github.com/ggml-org/llama.cpp/pull/32766)
 (branch `nemotron-academia`, commit `957aeb2e`) — compiled with CUDA in a
-multi-stage Docker build. The model itself is never baked into the image and
-never mounted at runtime: it is copied once from the HDD at container start,
-so the running server never touches the disk.
+multi-stage Docker build.
 
 ## Why this setup is great for 6 GB CUDA GPUs
 
 The whole model is 2.7 GB and runs fully offloaded (`-ngl 999`) with a 32k
-context, so a **6 GB card** (a plain RTX 3050 with 6 GB VRAM) has plenty of headroom for
+context, so a **6 GB card** (RTX 3050 with 6 GB VRAM) has plenty of headroom for
 the KV cache and CUDA overhead — no quantization-down, no context starvation,
 no CPU fallback. This is the cheapest way to run Dory 2.0 on 6 GB VRAM.
 
-Note: the **dmix** variant is a derivative of the upstream Nemotron-Dory
-weights — good, but not as good as the upstream weights themselves. See the
+Note: the **dmix** variant is a derivative of the Nemotron-Labs Dory 2.0
+weights — good, but not quite as good as the upstream weights themselves. See the
 video below for details.
 
 Measured on a 6 GB RTX 3050: **~30 tokens/s decode**.
