@@ -15,7 +15,7 @@ so the running server never touches the disk.
 The whole model is 2.7 GB and runs fully offloaded (`-ngl 999`) with a 32k
 context, so a **6 GB card** (RTX 3050 laptop class) has plenty of headroom for
 the KV cache and CUDA overhead — no quantization-down, no context starvation,
-no CPU fallback. This is the cheapest way to run Dory 2.0.
+no CPU fallback. This is the cheapest way to run Dory 2.0 on 6 GB VRAM.
 
 Note: the **dmix** variant is a derivative of the upstream Nemotron-Dory
 weights — good, but not as good as the upstream weights themselves. See the
