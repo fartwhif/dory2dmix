@@ -17,6 +17,8 @@ context, so a **6 GB card** (RTX 3050 laptop class) has plenty of headroom for
 the KV cache and CUDA overhead — no quantization-down, no context starvation,
 no CPU fallback. This is the cheapest way to run Dory 2.0 at full quality.
 
+Measured on a 6 GB RTX 3050: **~30 tokens/s decode**.
+
 ## Run
 
 ```sh
