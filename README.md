@@ -19,7 +19,7 @@ Note: the **dmix** variant is a derivative of the Nemotron-Labs Dory 2.0
 weights — good, but not quite as good as the upstream weights themselves. See the
 video below for details.
 
-Measured on a 6 GB RTX 3050: **~30 tokens/s decode**.
+Measured on a 6 GB RTX 3050 with 2 loops: **~30 tokens/s decode**.
 
 ## Run
 
